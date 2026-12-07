@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#151515">
+  <title>The Golden Promise | Wedding Invitation</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <audio id="backgroundMusic" loop preload="none">
+    <source src="assets/music/ngay-dau-tien.mp3" type="audio/mpeg">
+  </audio>
+
+  <main>
+    <section class="cover" id="home">
+      <div class="cover-shade"></div>
+      <div class="cover-content reveal">
+        <p class="eyebrow">THE WEDDING OF</p>
+        <h1><span id="groomCover">Minh Anh</span><i>&</i><span id="brideCover">Thu Hà</span></h1>
+        <p class="cover-date" id="coverDate">20 . 12 . 2026</p>
+        <div class="gold-line"></div>
+        <p class="cover-caption">A beautiful beginning, a promise forever</p>
+        <button class="gold-button" id="openInvitation">MỞ THIỆP CƯỚI</button>
+      </div>
+      <button class="image-upload cover-upload" data-image="coverImage">＋ Thêm ảnh bìa</button>
+      <input class="file-input" id="coverImageInput" type="file" accept="image/*">
+      <div class="scroll-hint">SCROLL TO EXPLORE <span>↓</span></div>
+    </section>
+
+    <nav class="nav">
+      <a href="#home" class="brand">T<span>&</span>H</a>
+      <div class="nav-links">
+        <a href="#invitation">Lời mời</a><a href="#story">Câu chuyện</a><a href="#gallery">Album</a><a href="#event">Sự kiện</a><a href="#rsvp">Xác nhận</a>
+      </div>
+    </nav>
+
+    <section class="section invitation" id="invitation">
+      <p class="eyebrow">WITH THE BLESSING OF OUR FAMILIES</p>
+      <h2>Trân trọng kính mời</h2>
+      <p class="intro">Gia đình chúng tôi trân trọng kính mời quý khách đến chung vui trong ngày hạnh phúc của</p>
+      <div class="names"><span id="groomName">Minh Anh</span><b>&</b><span id="brideName">Thu Hà</span></div>
+      <p class="date-large" id="dateLong">Chủ Nhật, ngày 20 tháng 12 năm 2026</p>
+      <div class="gold-line"></div>
+      <p class="muted">Sự hiện diện của quý vị là niềm vinh hạnh của gia đình chúng tôi.</p>
+    </section>
+
+    <section class="section story dark-section" id="story">
+      <div class="section-grid">
+        <div class="portrait-frame">
+          <div class="image-slot portrait-slot"><span>＋</span><small>Thêm ảnh chú rể</small><input type="file" accept="image/*" data-preview></div>
+        </div>
+        <div class="story-copy">
+          <p class="eyebrow">TWO HEARTS, ONE STORY</p>
+          <h2>Chuyện chúng mình</h2>
+          <p class="story-text">Từ những cuộc gặp gỡ giản đơn, chúng mình đã tìm thấy nhau, cùng sẻ chia những niềm vui và viết nên câu chuyện của riêng mình. Và hôm nay, chúng mình mong muốn được cùng bạn đánh dấu một khởi đầu mới.</p>
+          <p class="signature">Forever begins here.</p>
+        </div>
+        <div class="portrait-frame second-portrait">
+          <div class="image-slot portrait-slot"><span>＋</span><small>Thêm ảnh cô dâu</small><input type="file" accept="image/*" data-preview></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section gallery-section" id="gallery">
+      <p class="eyebrow">MOMENTS TO REMEMBER</p>
+      <h2>Our Gallery</h2>
+      <p class="muted">Những khoảnh khắc đẹp trên hành trình yêu thương</p>
+      <div class="gallery-grid">
+        <div class="image-slot gallery-tall"><span>＋</span><small>Thêm ảnh</small><input type="file" accept="image/*" data-preview></div>
+        <div class="image-slot"><span>＋</span><small>Thêm ảnh</small><input type="file" accept="image/*" data-preview></div>
+        <div class="image-slot"><span>＋</span><small>Thêm ảnh</small><input type="file" accept="image/*" data-preview></div>
+        <div class="image-slot"><span>＋</span><small>Thêm ảnh</small><input type="file" accept="image/*" data-preview></div>
+        <div class="image-slot"><span>＋</span><small>Thêm ảnh</small><input type="file" accept="image/*" data-preview></div>
+      </div>
+    </section>
+
+    <section class="countdown-section">
+      <p class="eyebrow">COUNTING DOWN TO FOREVER</p>
+      <h2>Save the Date</h2>
+      <div class="countdown" id="countdown">
+        <div><strong id="days">000</strong><span>NGÀY</span></div>
+        <div><strong id="hours">00</strong><span>GIỜ</span></div>
+        <div><strong id="minutes">00</strong><span>PHÚT</span></div>
+        <div><strong id="seconds">00</strong><span>GIÂY</span></div>
+      </div>
+      <p id="countdownMessage">Chúng mình rất mong được gặp bạn!</p>
+    </section>
+
+    <section class="section event-section" id="event">
+      <p class="eyebrow">JOIN OUR CELEBRATION</p>
+      <h2>Tiệc cưới</h2>
+      <div class="event-card">
+        <div class="event-icon">✦</div>
+        <p class="eyebrow">WEDDING RECEPTION</p>
+        <h3 id="eventTitle">TIỆC THÀNH HÔN</h3>
+        <p class="event-date" id="eventDate">18:00 | Chủ Nhật, 20.12.2026</p>
+        <p id="venueName">Trung tâm tiệc cưới Golden Palace</p>
+        <p class="muted" id="venueAddress">123 Đường Hạnh Phúc, Hà Nội</p>
+        <a class="outline-button" id="mapLink" href="https://maps.google.com" target="_blank" rel="noopener">XEM BẢN ĐỒ</a>
+      </div>
+    </section>
+
+    <section class="section rsvp-section" id="rsvp">
+      <p class="eyebrow">KINDLY REPLY</p>
+      <h2>Xác nhận tham dự</h2>
+      <p class="muted">Hãy gửi lời xác nhận để chúng mình chuẩn bị chu đáo hơn nhé.</p>
+      <form id="rsvpForm" class="rsvp-form">
+        <input type="text" id="guestName" placeholder="Tên của bạn" required>
+        <input type="number" id="guestCount" min="1" max="20" value="1" placeholder="Số người tham dự">
+        <select id="attendance"><option value="Có tham dự">Mình sẽ tham dự</option><option value="Rất tiếc, không thể tham dự">Mình không thể tham dự</option></select>
+        <textarea id="guestMessage" rows="3" placeholder="Lời nhắn gửi cô dâu chú rể (không bắt buộc)"></textarea>
+        <button class="gold-button" type="submit">GỬI XÁC NHẬN</button>
+      </form>
+      <p class="form-note" id="formNote">Bản demo: thông tin sẽ được mở trong ứng dụng email của bạn, chưa lưu vào cơ sở dữ liệu.</p>
+    </section>
+
+    <footer class="footer">
+      <p class="eyebrow">WITH LOVE</p>
+      <h2><span id="footerGroom">Minh Anh</span> <i>&</i> <span id="footerBride">Thu Hà</span></h2>
+      <p id="footerDate">20 . 12 . 2026</p>
+      <div class="gold-line"></div>
+      <small>THANK YOU FOR BEING PART OF OUR STORY</small>
+    </footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

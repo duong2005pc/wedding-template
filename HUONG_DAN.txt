@@ -1,0 +1,21 @@
+THE GOLDEN PROMISE - WEDDING TEMPLATE DEMO
+
+1. Giai nen wedding-template.zip.
+2. Mo thu muc wedding-template bang VS Code.
+3. Mo index.html bang trinh duyet (khuyen nghi cai Live Server trong VS Code, sau do chuot phai index.html > Open with Live Server).
+4. Sua ten/ngay/gio/dia diem trong dau file script.js, muc 1) CHINH THONG TIN CAP DOI.
+5. Bam cac o + Them anh de chon anh tu may tinh. Anh chi duoc xem truoc trong phien demo; chua duoc upload len may chu.
+6. Nhac demo: tao thu muc assets/music va dat file MP3 ma ban co quyen su dung vao do, ten ngay-dau-tien.mp3.
+   Nhac bat dau sau khi khach bam MO THIEP CUOI. Khong co nut bat/tat.
+7. RSVP hien la demo; chua luu du lieu vao database. Muon luu xac nhan can backend/form service.
+
+Luu y:
+- Template hien la HTML/CSS/JavaScript thuan, chua ket noi he thong tao thiep cua anh.
+- Google Fonts can internet. Neu khong co mang, trinh duyet se dung font serif/sans-serif du phong.
+- Anh chon trong demo khong tu dong duoc luu vao website; muon luu lau dai can them chuc nang upload/backend.
+- Bai hat Ngay Dau Tien co ban quyen. Hay tu them file nhac hop phap ma ban co quyen su dung; goi zip khong kem file bai hat.
+
+TEN MAC DINH DEMO:
+- Chu re: Nguyen Van A
+- Co dau: Nguyen Thi B
+Nguoi dung co the sua hai gia tri groom va bride trong phan wedding o dau file script.js.
